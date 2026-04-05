@@ -1,9 +1,9 @@
 import { defineConfig, devices } from '@playwright/test';
 import dotenv from 'dotenv';
 
- /*  dotenv.config({
+  dotenv.config({
     path: `env/.env.${process.env.ENV}`, // process is nodejs object, env contains environment variables, ENV is custom variable name
-  }) */
+  }) 
 
 export default defineConfig({
   globalTeardown: require.resolve('./utils/global-teardown'),
@@ -11,12 +11,12 @@ export default defineConfig({
   timeout: 30 * 1000,
   testDir: './tests',
   fullyParallel: false,
-  retries: 1,
+  //retries: 1,
   workers: process.env.CI ? 1 : undefined,
 
   reporter: [
     ['html', { outputFolder: 'reports/html-report'}],
-    ['allure-playwright', {outputFolder:'reports/allure-results'}]
+    ['allure-playwright', {outputFolder:'allure-results'}]
   ],
 
   use: {

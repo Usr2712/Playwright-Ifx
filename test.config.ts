@@ -1,7 +1,6 @@
 export class TestConfig{
  
-    appUrl="https://www.infineon.com"
+    appUrl="https://rahulshettyacademy.com/AutomationPractice/"
 
-    //valid login credentials
 
 }

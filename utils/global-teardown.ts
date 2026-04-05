@@ -4,7 +4,7 @@ async function globalTeardown() {
   console.log("Generating Allure Report...");
 
   execSync(
-    'npx allure generate reports/allure-results -o reports/allure-report --clean --single-file',
+    'npx allure generate allure-results -o allure-report --clean --single-file',
     { stdio: 'inherit' }
   );
 

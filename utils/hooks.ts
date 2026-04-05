@@ -1,5 +1,5 @@
 import { test as base } from '@playwright/test';
-import { TestConfig } from '../../Infineon Automation/test.config'
+import { TestConfig } from '../../Playwright-Ifx/test.config'
 
 export const test = base.extend({
   // you can add fixtures here if needed
